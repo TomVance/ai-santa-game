@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sleigh over London</title>
+    <script type="module" crossorigin src="/ai-santa-game/assets/index-Dl-Rf7Fx.js"></script>
+    <link rel="stylesheet" crossorigin href="/ai-santa-game/assets/index-Dqy9CFsE.css">
+  </head>
+  <body>
+    <canvas id="game"></canvas>
+    <div id="hud">
+      <div id="hud-left">
+        <div class="readout"><span id="spd">0</span><small>mph</small></div>
+        <div class="readout dim"><span id="alt">0</span><small>ft</small></div>
+        <div id="boostrow"><small>Boost</small><div id="boostbar"><i id="boostfill"></i></div></div>
+      </div>
+      <div id="run" hidden>
+        <div id="tally"><small>Score</small><span id="score">0</span><em><b id="count">0</b> delivered</em></div>
+        <div id="clock"><small>Until dawn</small><span id="timer">4:30</span></div>
+        <div id="combo"><small>Streak</small><span id="combo-x">×1</span><div class="bar"><i id="combo-fill"></i></div></div>
+      </div>
+      <div id="markers" hidden></div>
+      <div id="toasts"></div>
+      <div id="hurt"></div>
+      <div id="fade"></div>
+      <div id="hint"></div>
+      <a id="attribution" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">Map data © OpenStreetMap contributors</a>
+    </div>
+    <div id="overlay" hidden><div id="panel"></div></div>
+    <div id="loading"><div class="mark">Sleigh over London</div><div class="bar"><i></i></div></div>
+    <div id="fatal" hidden></div>
+  </body>
+</html>
